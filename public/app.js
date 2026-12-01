@@ -4,9 +4,8 @@ $.getJSON("/api/menu", function (items) {
     $("#menu-list").append('<div class="col-sm-4"><div class="card"><h3>' + m.name + "</h3><p>₹" + m.price + "</p></div></div>");
   });
 });
-// WEAKNESS: user input written as raw HTML with jQuery 1.12.4
+// FIX: user input rendered as text, never HTML
 $("#q").on("keyup", function () {
-  $("#results").html("Results for <b>" + $(this).val() + "</b>");
+  $("#results").text("Results for " + $(this).val());
 });
 $("#order-form").on("submit", function (e) { e.preventDefault(); alert("Demo only — no order placed."); });
-//# sourceMappingURL=app.js.map
