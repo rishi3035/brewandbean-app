@@ -1,0 +1,15 @@
+{
+  "name": "brewandbean-app",
+  "version": "1.0.0",
+  "description": "DEMO TARGET: fictional coffee shop app with intentional security weaknesses, built for a Hack My Website scan demo. All data is fake.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cookie-parser": "^1.4.6",
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
