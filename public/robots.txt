@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /backup.sql
+Disallow: /config.json
+Disallow: /env.bak
+Disallow: /debug.log
+Disallow: /wp-config.php.bak
+Disallow: /docker-compose.yml
+Disallow: /admin/credentials.txt
+Disallow: /phpinfo.php

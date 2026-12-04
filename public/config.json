@@ -1,0 +1,19 @@
+{
+  "environment": "production-demo",
+  "database": {
+    "host": "10.0.12.44",
+    "port": 5432,
+    "name": "brewandbean_prod",
+    "user": "bb_admin",
+    "password": "DEMO-DB-PASSWORD-NOT-REAL-9912"
+  },
+  "payment": {
+    "provider": "demo_pay",
+    "secret_key": "DEMO-PAYMENT-SECRET-NOT-REAL-8821",
+    "webhook_secret": "DEMO-WEBHOOK-SECRET-NOT-REAL-7730"
+  },
+  "auth": {
+    "jwt_secret": "DEMO-JWT-SECRET-NOT-REAL-6640",
+    "admin_api_key": "DEMO-ADMIN-KEY-NOT-REAL-5519"
+  }
+}

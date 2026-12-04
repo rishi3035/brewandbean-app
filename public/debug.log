@@ -1,0 +1,8 @@
+[2026-12-04T09:12:04.112Z] INFO  Server starting on internal node 10.0.12.44:3000
+[2026-12-04T09:12:05.004Z] WARN  Connected to primary DB 10.0.12.44:5432 as bb_admin
+[2026-12-04T09:15:41.889Z] ERROR Unhandled exception in /api/orders:
+Error: Connection timeout to upstream payment gateway
+    at PaymentClient.charge (/app/src/services/payment.js:48:11)
+    at OrderController.create (/app/src/controllers/order.js:112:23)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+[2026-12-04T09:16:02.301Z] DEBUG Auth header received: Bearer DEMO-INTERNAL-DEBUG-TOKEN-3307

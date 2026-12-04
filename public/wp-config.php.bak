@@ -1,0 +1,8 @@
+<?php
+// Brew & Bean Coffee Co. — DEMO ONLY (fictional)
+define( 'DB_NAME', 'brewandbean_wp' );
+define( 'DB_USER', 'bb_wp_user' );
+define( 'DB_PASSWORD', 'DEMO-WP-DB-PASSWORD-NOT-REAL-2204' );
+define( 'DB_HOST', '10.0.12.44' );
+define( 'AUTH_KEY', 'DEMO-WP-AUTH-KEY-NOT-REAL-1102' );
+define( 'SECURE_AUTH_KEY', 'DEMO-WP-SECURE-KEY-NOT-REAL-1103' );

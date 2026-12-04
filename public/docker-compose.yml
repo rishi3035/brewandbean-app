@@ -1,0 +1,11 @@
+version: "3.8"
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: DEMO-MYSQL-ROOT-PASSWORD-NOT-REAL-5501
+      MYSQL_DATABASE: brewandbean_prod
+      MYSQL_USER: bb_admin
+      MYSQL_PASSWORD: DEMO-DB-PASSWORD-NOT-REAL-9912
+    ports:
+      - "3306:3306"
